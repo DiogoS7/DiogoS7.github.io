@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-13T22:19:50.300Z",
+  "generated": "2026-11-30T17:44:30.533Z",
   "user": "DiogoS7",
   "repos": [
     {
@@ -11,26 +11,88 @@
       "language": "JavaScript",
       "topics": [],
       "featured": true,
-      "source": "5953d76536a835d5578c1863045bb274c098a4f6|Personal CV interactive website|",
-      "summary": "An interactive personal CV website that visualizes career milestones through a solar-system-themed canvas animation.",
+      "source": "abf4d16ce503d27f619bf5ee980b11f89bf7598b|Personal CV interactive website|",
+      "summary": "An interactive personal CV website that uses a solar-system-themed canvas animation to represent career milestones.",
       "highlights": [
-        "Features an 'Ask my CV' terminal powered by Cloudflare Workers AI to answer questions about professional experience.",
-        "Uses a GitHub Action to automatically generate AI-written repository cards via README analysis.",
-        "Includes skill-based project filtering and a responsive design with light and dark themes.",
-        "Built without frameworks or build steps using vanilla web technologies."
+        "Includes an 'Ask my CV' terminal powered by Cloudflare Workers AI to answer questions about professional experience.",
+        "Features skill-based project filtering and a responsive screenshot gallery.",
+        "Uses GitHub Actions to automatically generate and update project cards for other repositories via AI."
       ],
       "stack": [
         "JavaScript",
         "HTML",
         "CSS",
         "Cloudflare Workers AI",
-        "GitHub Actions"
+        "Git & GitHub"
       ],
       "skills": [
         "Automated testing & CI",
-        "Git & GitHub",
+        "Git & GitHub"
+      ],
+      "ai": true
+    },
+    {
+      "name": "Launchpad",
+      "full_name": "DiogoS7/Launchpad",
+      "url": "https://github.com/DiogoS7/Launchpad",
+      "homepage": "",
+      "description": "Employee onboarding app on Salesforce: BA documentation, data model, Flows and Agentforce",
+      "language": "Apex",
+      "topics": [],
+      "featured": true,
+      "source": "7a20a7e67f8103e1bd6aade69a5c8d41698abd3a|Employee onboarding app on Salesforce: BA documentation, data model, Flows and Agentforce|",
+      "summary": "A Salesforce-based employee onboarding application designed to automate task assignment, role preparation, and progress tracking for HR and new hires.",
+      "highlights": [
+        "Includes full business analysis documentation: AS-IS/TO-BE processes, functional requirements, and user stories.",
+        "Features automated task generation via record-triggered Flows and custom Apex managed sharing.",
+        "Implements custom Lightning Web Components for real-time KPI tracking and progress visualization.",
+        "Managed using Scrum methodology with documented sprints, story points, and release milestones."
+      ],
+      "stack": [
+        "Salesforce",
+        "Apex",
         "JavaScript",
-        "HTML & CSS"
+        "HTML",
+        "CSS",
+        "Python"
+      ],
+      "skills": [
+        "Requirements gathering",
+        "Functional analysis",
+        "User stories",
+        "Documentation & traceability",
+        "Agile delivery",
+        "Scrum",
+        "Testing & QA",
+        "Git & GitHub"
+      ],
+      "ai": true
+    },
+    {
+      "name": "dronyDeliv",
+      "full_name": "DiogoS7/dronyDeliv",
+      "url": "https://github.com/DiogoS7/dronyDeliv",
+      "homepage": "",
+      "description": "Drone network management, layered on a package delivery network, built in Python",
+      "language": "Python",
+      "topics": [],
+      "featured": true,
+      "source": "24f642a498a3b12da6c4c2f8901258f1a302841b|Drone network management, layered on a package delivery network, built in Python|",
+      "summary": "A command-line scheduler for a drone delivery company that assigns parcel orders to a drone fleet based on capacity, range, and availability.",
+      "highlights": [
+        "Refactored from a university project into a tested, installable Python package",
+        "Implements a multi-criteria priority algorithm for drone selection",
+        "Automated testing with 21 unit and end-to-end tests",
+        "Includes CI workflows for Python 3.10–3.13"
+      ],
+      "stack": [
+        "Python",
+        "pytest",
+        "Git & GitHub"
+      ],
+      "skills": [
+        "Automated testing & CI",
+        "Git & GitHub"
       ],
       "ai": true
     },
@@ -43,13 +105,13 @@
       "language": "PowerShell",
       "topics": [],
       "featured": true,
-      "source": "e9c99a431d2127f62b64937249ca5246fc7ba4e7|Houston, we have a solution. A consulting delivery platform built on Power Apps, Power Automate and Power BI.|",
-      "summary": "A consulting delivery platform designed to manage the full engagement lifecycle, including staffing, scoping, and post-go-live support.",
+      "source": "5962b60625727381caba7234c0560bb2d3019877|Houston, we have a solution. A consulting delivery platform built on Power Apps, Power Automate and Power BI.|",
+      "summary": "A consulting delivery platform designed to manage the full engagement lifecycle, including staffing, scoping, delivery, and post-go-live support.",
       "highlights": [
-        "Includes modules for consultant staffing, skills matrix tracking, and incident management with SLAs",
-        "Features automated timesheet approval flows and proactive skill-gap alerts",
-        "Integrates embedded Power BI analytics for utilization and bench forecasting",
-        "Implements a centralized Dataverse data model for consultants, clients, and engagements"
+        "Includes modules for consultant staffing, skills matrix tracking, and requirement management.",
+        "Features an integrated Power BI dashboard for utilisation and bench forecasting.",
+        "Automates processes such as timesheet approvals and certification verification using Power Automate.",
+        "Uses GitHub Actions and Power Platform CLI for solution source control and CI/CD."
       ],
       "stack": [
         "Power Platform",
@@ -65,75 +127,6 @@
         "Automated testing & CI",
         "Power Platform",
         "Power BI",
-        "Git & GitHub"
-      ],
-      "ai": true
-    },
-    {
-      "name": "dronyDeliv",
-      "full_name": "DiogoS7/dronyDeliv",
-      "url": "https://github.com/DiogoS7/dronyDeliv",
-      "homepage": "",
-      "description": "Drone network management, layered on a package delivery network, built in Python",
-      "language": "Python",
-      "topics": [],
-      "featured": true,
-      "source": "b99e391421d6e6e66630c20d90483066b5bb5e36|Drone network management, layered on a package delivery network, built in Python|",
-      "summary": "A command-line scheduler for managing a drone delivery fleet and parcel orders.",
-      "highlights": [
-        "Assigns drones to parcels based on zone, availability, autonomy, and weight capacity.",
-        "Generates updated fleet states and delivery timetables from input files.",
-        "Refactored into a tested, installable Python package with CI integration."
-      ],
-      "stack": [
-        "Python",
-        "pytest",
-        "GitHub Actions"
-      ],
-      "skills": [
-        "Automated testing & CI",
-        "Git & GitHub",
-        "Python"
-      ],
-      "ai": true
-    },
-    {
-      "name": "Launchpad",
-      "full_name": "DiogoS7/Launchpad",
-      "url": "https://github.com/DiogoS7/Launchpad",
-      "homepage": "",
-      "description": "Employee onboarding app on Salesforce: BA documentation, data model, Flows and Agentforce",
-      "language": "JavaScript",
-      "topics": [],
-      "featured": true,
-      "source": "065c523b5d41308b51b985e1244a9c70d729f547|Employee onboarding app on Salesforce: BA documentation, data model, Flows and Agentforce|",
-      "summary": "A Salesforce-based employee onboarding application designed to automate task assignment, role preparation, and progress tracking for IT consultancy firms.",
-      "highlights": [
-        "End-to-end business analysis including AS-IS/TO-BE process mapping and requirements traceability.",
-        "All business logic is declarative (no Apex): record-triggered Flows and validation rules.",
-        "Two custom Lightning Web Components, built without Apex, for real-time KPI monitoring and visual progress tracking.",
-        "Includes a full documentation suite with user stories, acceptance criteria, and data models."
-      ],
-      "stack": [
-        "Salesforce",
-        "Salesforce Flow",
-        "Lightning Web Components",
-        "Lightning App Builder",
-        "JavaScript"
-      ],
-      "skills": [
-        "Salesforce",
-        "Salesforce Flow",
-        "Lightning App Builder",
-        "Apex & LWC",
-        "JavaScript",
-        "Requirements gathering",
-        "Functional analysis",
-        "User stories",
-        "BPMN",
-        "Documentation & traceability",
-        "Testing & QA",
-        "Automated testing & CI",
         "Git & GitHub"
       ],
       "ai": true
