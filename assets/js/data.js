@@ -53,6 +53,20 @@ const CV = {
   ],
   projects: [
     /* newest release first */
+{ name:"DS Productions games", category:"Games", repo:"DiogoS7/DS-Productions",
+      url:"https://github.com/DiogoS7/DS-Productions",
+      desc:"My games portfolio, as a game. A side-scrolling platformer where every project has its own world: Brawl Arena, Drakegaze and Ten Years to Dawn. Plain JavaScript and canvas.",
+      skills:["HTML & CSS","JavaScript","Automated testing & CI","Git & GitHub"],
+      context:"Personal project · 2026",
+      shots:[
+        {src:"assets/img/shots/games-cover.webp", caption:"DS Productions games: a portfolio you play"},
+        {src:"assets/img/shots/games-arena.webp", caption:"Brawl Arena's world: an arena brawler for the phone, released"},
+        {src:"assets/img/shots/games-drakegaze.webp", caption:"Drakegaze's world: a life counter app, getting ready for release"},
+        {src:"assets/img/shots/games-dawn.webp", caption:"Ten Years to Dawn's world: a 2D-HD action RPG in development"},
+        {src:"assets/img/shots/games-card.webp", caption:"Each game opens with its pictures and details"},
+        {src:"assets/img/shots/games-phone.webp", caption:"Phone layout with touch buttons"}
+      ],
+      details:["Five worlds drawn in code at the screen's own resolution","Hitboxes measured from the drawings, visible with ?hitboxes in the address","Keyboard, touch and gamepad controls","A plain list of all the games for visitors who don't want to play","No frameworks or build step"] },
 { name:"Houston", category:"Power Platform", repo:"DiogoS7/Houston",
       url:"https://github.com/DiogoS7/Houston",
       desc:"Houston, we have a solution. A consulting delivery platform on Microsoft Power Platform, shipped in releases. v1.0 Bench covers staffing: timesheets, approvals and a bench forecast across a Power App, Power Automate flows and an embedded Power BI report.",
@@ -160,7 +174,7 @@ const CV = {
     { label:"Email", value:"diogofasantos7@gmail.com", href:"mailto:diogofasantos7@gmail.com" },
     { label:"LinkedIn", value:"linkedin.com/in/diogo-santos-b22801243", href:"https://www.linkedin.com/in/diogo-santos-b22801243/" },
     { label:"GitHub", value:"github.com/DiogoS7", href:"https://github.com/DiogoS7" },
-    { label:"My games", value:"claude.ai/artifact/Fj2SNV4zhW9LrQiizf1KYd", href:"https://claude.ai/artifact/Fj2SNV4zhW9LrQiizf1KYd" },
+    { label:"My games", value:"github.com/DiogoS7/DS-Productions", href:"https://github.com/DiogoS7/DS-Productions" },
     { label:"Trailhead", value:"salesforce.com/trailblazer/diogosantos00", href:"https://www.salesforce.com/trailblazer/diogosantos00" },
   ],
 };
