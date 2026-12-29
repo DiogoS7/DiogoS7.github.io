@@ -55,6 +55,7 @@ const CV = {
     /* newest release first */
 { name:"DS Productions games", category:"Games", repo:"DiogoS7/DS-Productions",
       url:"https://github.com/DiogoS7/DS-Productions",
+      demo:"https://diogos7.github.io/DS-Productions/",
       desc:"My games portfolio, as a game. A side-scrolling platformer where every project has its own world: Brawl Arena, Drakegaze and Ten Years to Dawn. Plain JavaScript and canvas.",
       skills:["HTML & CSS","JavaScript","Automated testing & CI","Git & GitHub"],
       context:"Personal project · 2026",
@@ -174,7 +175,7 @@ const CV = {
     { label:"Email", value:"diogofasantos7@gmail.com", href:"mailto:diogofasantos7@gmail.com" },
     { label:"LinkedIn", value:"linkedin.com/in/diogo-santos-b22801243", href:"https://www.linkedin.com/in/diogo-santos-b22801243/" },
     { label:"GitHub", value:"github.com/DiogoS7", href:"https://github.com/DiogoS7" },
-    { label:"My games", value:"github.com/DiogoS7/DS-Productions", href:"https://github.com/DiogoS7/DS-Productions" },
+    { label:"My games", value:"diogos7.github.io/DS-Productions", href:"https://diogos7.github.io/DS-Productions/" },
     { label:"Trailhead", value:"salesforce.com/trailblazer/diogosantos00", href:"https://www.salesforce.com/trailblazer/diogosantos00" },
   ],
 };
