@@ -160,6 +160,7 @@ const CV = {
     { label:"Email", value:"diogofasantos7@gmail.com", href:"mailto:diogofasantos7@gmail.com" },
     { label:"LinkedIn", value:"linkedin.com/in/diogo-santos-b22801243", href:"https://www.linkedin.com/in/diogo-santos-b22801243/" },
     { label:"GitHub", value:"github.com/DiogoS7", href:"https://github.com/DiogoS7" },
+    { label:"My games", value:"claude.ai/artifact/Fj2SNV4zhW9LrQiizf1KYd", href:"https://claude.ai/artifact/Fj2SNV4zhW9LrQiizf1KYd" },
     { label:"Trailhead", value:"salesforce.com/trailblazer/diogosantos00", href:"https://www.salesforce.com/trailblazer/diogosantos00" },
   ],
 };
