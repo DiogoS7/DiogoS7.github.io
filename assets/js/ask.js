@@ -53,7 +53,7 @@
       print(`Diogo Santos · BA/QA consultant, Lisbon.${now ? ` Currently ${esc(now.title)} at ${esc(now.org.split(" · ")[0])}.` : ""}`);
     },
     ls(){
-      print(CV.projects.map(p => `<b>${esc(p.name.padEnd(16))}</b> ${esc(p.category)}`).join("\n") +
+      print(CV.projects.map(p => `<b>${esc(p.name.padEnd(20))}</b> ${esc(p.category)}`).join("\n") +
         `\n\nType <b>open &lt;name&gt;</b> to open one, or ask about it.`);
     },
     open(arg){

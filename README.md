@@ -26,11 +26,11 @@ Scroll and a rocket flies out from Mercury, one planet per milestone, towards th
 
 | Ask my CV | Ask my CV, dark theme |
 | --- | --- |
-| ![Ask my CV terminal: whoami, then "Which projects show Salesforce skills?" answered with a link to Launchpad](docs/screenshots/ask.png) | ![Ask my CV terminal in the dark theme: whoami, then ls listing the projects](docs/screenshots/ask-dark.png) |
+| ![Ask my CV terminal: whoami, then ls listing the projects](docs/screenshots/ask.png) | ![Ask my CV terminal in the dark theme: whoami, then ls listing the projects](docs/screenshots/ask-dark.png) |
 
 | Ask my CV on a phone | Ask my CV on a phone, dark theme |
 | --- | --- |
-| <img src="docs/screenshots/phone-ask.png" alt="Ask my CV terminal on a phone, answering that his automated testing experience comes from personal projects" width="300"> | <img src="docs/screenshots/phone-ask-dark.png" alt="Ask my CV terminal on a phone in the dark theme, answering that he used Jira at Avanade and Winning" width="300"> |
+| <img src="docs/screenshots/phone-ask.png" alt="Ask my CV terminal on a phone: whoami, then ls listing the projects" width="300"> | <img src="docs/screenshots/phone-ask-dark.png" alt="Ask my CV terminal on a phone in the dark theme: whoami, then ls listing the projects" width="300"> |
 
 ## Features
 
