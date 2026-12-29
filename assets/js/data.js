@@ -62,7 +62,7 @@ const CV = {
       shots:[
         {src:"assets/img/shots/games-cover.webp", caption:"DS Productions games: a portfolio you play"},
         {src:"assets/img/shots/games-arena.webp?v=20261229-2", caption:"Brawl Arena's world: an arena brawler for the phone, released"},
-        {src:"assets/img/shots/games-drakegaze.webp", caption:"Drakegaze's world: an MTG Commander life counter, getting ready for release"},
+        {src:"assets/img/shots/games-drakegaze.webp?v=20261229-2", caption:"Drakegaze's world: an MTG Commander life counter, getting ready for release"},
         {src:"assets/img/shots/games-dawn.webp", caption:"Ten Years to Dawn's world: a 2D-HD action RPG in development"},
         {src:"assets/img/shots/games-card.webp", caption:"Each game opens with its pictures and details"},
         {src:"assets/img/shots/games-phone.webp", caption:"Phone layout with touch buttons"}
