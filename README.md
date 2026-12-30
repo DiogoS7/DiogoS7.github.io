@@ -130,4 +130,4 @@ The repository is named `DiogoS7.github.io`, so GitHub Pages serves it at https:
 
 ## License
 
-[MIT](LICENSE) © Diogo Santos
+© 2026 Diogo Santos, all rights reserved. You can look at the code and try it, but not reuse it: see [LICENSE](LICENSE).
