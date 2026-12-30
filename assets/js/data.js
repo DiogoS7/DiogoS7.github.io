@@ -56,16 +56,16 @@ const CV = {
 { name:"DS Productions games", category:"Games", repo:"DiogoS7/DS-Productions",
       url:"https://github.com/DiogoS7/DS-Productions",
       demo:"https://diogos7.github.io/DS-Productions/",
-      desc:"My games portfolio, as a game. A side-scrolling platformer where every project has its own world: Brawl Arena, Drakegaze and Ten Years to Dawn. Plain JavaScript and canvas.",
+      desc:"My games portfolio, as a game. A side-scrolling platformer where every project has its own world: Arena Stars, Drakegaze and Ten Years to Dawn. Plain JavaScript and canvas.",
       skills:["HTML & CSS","JavaScript","Automated testing & CI","Git & GitHub"],
       context:"Personal project · 2026",
       shots:[
         {src:"assets/img/shots/games-cover.webp", caption:"DS Productions games: a portfolio you play"},
-        {src:"assets/img/shots/games-arena.webp?v=20261229-2", caption:"Brawl Arena's world: an arena brawler for the phone, released"},
+        {src:"assets/img/shots/games-arena.webp?v=20261230", caption:"Arena Stars' world: an arena brawler for the phone, released"},
         {src:"assets/img/shots/games-drakegaze.webp?v=20261229-2", caption:"Drakegaze's world: an MTG Commander life counter, getting ready for release"},
         {src:"assets/img/shots/games-dawn.webp", caption:"Ten Years to Dawn's world: a 2D-HD action RPG in development"},
         {src:"assets/img/shots/games-card.webp", caption:"Each game opens with its pictures and details"},
-        {src:"assets/img/shots/games-phone.webp", caption:"Phone layout with touch buttons"}
+        {src:"assets/img/shots/games-phone.webp?v=20261230", caption:"Phone layout with touch buttons"}
       ],
       details:["Five worlds drawn in code at the screen's own resolution","Hitboxes measured from the drawings, visible with ?hitboxes in the address","Keyboard, touch and gamepad controls","A plain list of all the games for visitors who don't want to play","No frameworks or build step"] },
 { name:"Houston", category:"Power Platform", repo:"DiogoS7/Houston",
